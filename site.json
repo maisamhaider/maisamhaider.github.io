@@ -67,7 +67,7 @@
     { "name": "Atomiser", "line": "A shelf for your perfumes.", "status": "In development", "tags": "Android / Kotlin / Jetpack Compose / ML Kit", "url": "", "icon": "atomiser/design/icon/png/playstore-512.png" },
     { "name": "Nightbook", "line": "A dream journal for the morning.", "status": "In development", "tags": "Android / Kotlin", "url": "" },
     { "name": "Projet Leyenda", "line": "Neural networks that classify, denoise and caption images.", "status": "In progress at CESI", "tags": "Python / TensorFlow", "url": "" },
-    { "name": "zilloris.com", "line": "The studio site. Plain HTML, no JavaScript, no tracking.", "status": "Live", "tags": "HTML / CSS / GitHub Pages", "url": "https://zilloris.com", "icon": "zilloris-site/src/favicon.svg" }
+    { "name": "zilloris.com", "line": "The studio site. Plain HTML, no JavaScript, no tracking.", "status": "Live", "tags": "HTML / CSS / GitHub Pages", "url": "https://zilloris.com", "icon": "review/brand/zilloris/2026-12/final-dot/web/favicon.svg" }
   ],
 
   "essays": [
